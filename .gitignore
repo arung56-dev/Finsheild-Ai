@@ -1,0 +1,29 @@
+# Environment files (never commit credentials)
+.env
+*.env
+!*.env.example
+backend/.env
+frontend/.env
+
+# Python / Virtualenv / Cache / Models
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.db
+backend/models_store/*.joblib
+
+# Frontend / Node / TypeScript / Playwright
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.tsbuildinfo
+playwright-report/
+test-results/
+blob-report/

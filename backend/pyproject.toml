@@ -1,0 +1,16 @@
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*.py" = ["E402"]
+"alembic/*.py" = ["E402"]
+"alembic/versions/*.py" = ["W291"]
+
+[tool.black]
+line-length = 110
+target-version = ["py312"]

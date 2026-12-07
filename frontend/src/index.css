@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fs-bg: #0b1220;
+  --fs-surface: #172235;
+  --fs-subtle: #101827;
+  --fs-text: #f8fafc;
+  --fs-border: rgba(148, 163, 184, 0.14);
+}
+
+html.light {
+  --fs-bg: #f1f5f9;
+  --fs-surface: #ffffff;
+  --fs-subtle: #f8fafc;
+  --fs-text: #0f172a;
+  --fs-border: rgba(15, 23, 42, 0.12);
+}
+
+@layer base {
+  body {
+    background-color: var(--fs-bg);
+    color: var(--fs-text);
+    font-family: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--fs-bg);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #24324b;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334668;
+  }
+
+  :focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+  }
+}
+
+.panel-surface {
+  background-color: var(--fs-surface);
+  border: 1px solid var(--fs-border);
+  border-radius: 0.75rem;
+}
+
+.panel-subtle {
+  background-color: var(--fs-subtle);
+  border: 1px solid var(--fs-border);
+  border-radius: 0.625rem;
+}
+
+/* Light theme surface & contrast overrides preserving dark navy brand default */
+html.light .bg-\[\#0B1220\] {
+  background-color: #f1f5f9 !important;
+}
+html.light .bg-\[\#101827\],
+html.light .bg-\[\#101827\]\/95 {
+  background-color: #ffffff !important;
+}
+html.light .bg-\[\#172235\] {
+  background-color: #ffffff !important;
+}
+html.light .text-white {
+  color: #0f172a !important;
+}
+html.light .text-slate-100,
+html.light .text-slate-200 {
+  color: #1e293b !important;
+}
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+html.light .text-slate-400 {
+  color: #475569 !important;
+}
+html.light .border-slate-800,
+html.light .border-slate-800\/90,
+html.light .border-slate-800\/80,
+html.light .border-slate-700 {
+  border-color: rgba(15, 23, 42, 0.14) !important;
+}
